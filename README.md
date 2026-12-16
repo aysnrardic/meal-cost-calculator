@@ -1,2 +1,2 @@
 # meal-cost-calculator
-Final project for the Introduction to Programming (Python) course at ReDI School Denmark. A meal cost calculator using ingredient prices, quantities and waste factors, inspired by my culinary training in Denmark.
+A Python prototype for automating professional kitchen costing, inspired by the Danish C-skema calculation method used during my culinary training at Hotel- og Restaurantskolen. Developed as a final project at ReDI School Denmark.
